@@ -1,0 +1,46 @@
+{
+  "promotions": [
+    {
+      "id": "promo1",
+      "productId":"p1",
+      "type": "PERCENT",
+      "percent": 20,
+      "buyX": null,
+      "payY": null,
+      "startAtEpoch": null,
+      "endAtEpoch": null
+    },
+{
+      "id": "promo2",
+      "productId":"p2",
+      "type": "BUY_X_PAY_Y",
+      "percent": null,
+      "buyX": 2,
+      "payY": 1,
+      "startAtEpoch": null,
+      "endAtEpoch": null
+    },
+{
+      "id": "promo3",
+      "productId":"p3",
+      "type": "PERCENT",
+      "percent": 10,
+      "buyX": null,
+      "payY": null,
+      "startAtEpoch": null,
+      "endAtEpoch": null
+    },
+
+{
+      "id": "promo4",
+      "productId":"p5",
+      "type": "BUY_X_PAY_Y",
+      "percent": null,
+      "buyX": 3,
+      "payY": 2,
+      "startAtEpoch": null,
+      "endAtEpoch": null
+    },
+
+  ]
+}
