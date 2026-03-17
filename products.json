@@ -1,5 +1,5 @@
 {
-  "products" : [
+  "products": [
     {
       "id": "p1",
       "name": "Leche entera 1L",
@@ -8,13 +8,45 @@
       "stock": 120,
       "imageUrl": "https://unsplash.com/es/fotos/carton-de-leche-itambe-natural-dxb_HSjoQ40"
     },
-{
-      "id": "p1",
-      "name": "Leche entera 1L",
+    {
+      "id": "p2",
+      "name": "Huevos de campo (12u)",
       "category": "Dairy",
-      "unitPrice": 1300,
-      "stock": 120,
-      "imageUrl": "https://unsplash.com/es/fotos/carton-de-leche-itambe-natural-dxb_HSjoQ40"
-    }  
+      "unitPrice": 3000,
+      "stock": 60,
+      "imageUrl": "https://unsplash.com/es/fotos/huevos-marrones-en-bandeja-negra-SQrUARVbqho"
+    },
+    {
+      "id": "p3",
+      "name": "Pan Integral",
+      "category": "Bakery",
+      "unitPrice": 1800,
+      "stock": 90,
+      "imageUrl": "https://unsplash.com/es/fotos/un-pan-recien-horneado-en-una-rejilla-para-enfriar-7yrU4g5Ve4U"
+    },
+    {
+      "id": "p4",
+      "name": "Manzanas rojas (1kg)",
+      "category": "Fruits",
+      "unitPrice": 1200,
+      "stock": 100,
+      "imageUrl": "https://unsplash.com/es/fotos/manojo-de-manzanas-rojas-wXuzS9xR49M"
+    },
+    {
+      "id": "p5",
+      "name": "Pechuga de pollo (500gr)"
+      "category": "Meat",
+      "unitPrice": 2300,
+      "stock": 50,
+      "imageUrl": "https://unsplash.com/es/fotos/carne-cruda-sobre-mesa-de-madera-marron-DNQLBdGdld0"
+    },
+    {
+      "id": "p6",
+      "name": "Cerveza BrewDog (330ml) "
+      "category": "Drink",
+      "unitPrice": 3300,
+      "stock": 150,
+      "imageUrl": "https://unsplash.com/es/fotos/lata-azul-y-blanca-sobre-mesa-blanca-E5THsIFr3P0"
+    },
   ]
 }
