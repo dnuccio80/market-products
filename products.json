@@ -34,7 +34,7 @@
     },
     {
       "id": "p5",
-      "name": "Pechuga de pollo (500gr)"
+      "name": "Pechuga de pollo (500gr)",
       "category": "Meat",
       "unitPrice": 2300,
       "stock": 50,
@@ -42,11 +42,11 @@
     },
     {
       "id": "p6",
-      "name": "Cerveza BrewDog (330ml) "
+      "name": "Cerveza BrewDog (330ml)",
       "category": "Drink",
       "unitPrice": 3300,
       "stock": 150,
       "imageUrl": "https://unsplash.com/es/fotos/lata-azul-y-blanca-sobre-mesa-blanca-E5THsIFr3P0"
-    },
+    }
   ]
 }
