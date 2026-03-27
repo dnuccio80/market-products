@@ -6,7 +6,7 @@
       "category": "Dairy",
       "unitPrice": 1300,
       "stock": 120,
-      "imageUrl": "https://unsplash.com/es/fotos/carton-de-leche-itambe-natural-dxb_HSjoQ40"
+      "imageUrl": "https://images.unsplash.com/photo-1563636619-e9143da7973b?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     },
     {
       "id": "p2",
@@ -14,7 +14,7 @@
       "category": "Dairy",
       "unitPrice": 3000,
       "stock": 60,
-      "imageUrl": "https://unsplash.com/es/fotos/huevos-marrones-en-bandeja-negra-SQrUARVbqho"
+      "imageUrl": "https://images.unsplash.com/photo-1649893210327-ce28a3e446b7?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     },
     {
       "id": "p3",
@@ -22,7 +22,7 @@
       "category": "Bakery",
       "unitPrice": 1800,
       "stock": 90,
-      "imageUrl": "https://unsplash.com/es/fotos/un-pan-recien-horneado-en-una-rejilla-para-enfriar-7yrU4g5Ve4U"
+      "imageUrl": "https://images.unsplash.com/photo-1765058515064-262080b195dc?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     },
     {
       "id": "p4",
@@ -30,7 +30,7 @@
       "category": "Fruits",
       "unitPrice": 1200,
       "stock": 100,
-      "imageUrl": "https://unsplash.com/es/fotos/manojo-de-manzanas-rojas-wXuzS9xR49M"
+      "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     },
     {
       "id": "p5",
@@ -38,7 +38,7 @@
       "category": "Meat",
       "unitPrice": 2300,
       "stock": 50,
-      "imageUrl": "https://unsplash.com/es/fotos/carne-cruda-sobre-mesa-de-madera-marron-DNQLBdGdld0"
+      "imageUrl": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     },
     {
       "id": "p6",
@@ -46,7 +46,7 @@
       "category": "Drink",
       "unitPrice": 3300,
       "stock": 150,
-      "imageUrl": "https://unsplash.com/es/fotos/lata-azul-y-blanca-sobre-mesa-blanca-E5THsIFr3P0"
+      "imageUrl": "https://images.unsplash.com/photo-1617650493603-9d723f24a11a?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
     }
   ]
 }
