@@ -7,8 +7,8 @@
       "percent": 20,
       "buyX": null,
       "payY": null,
-      "startAtEpoch": null,
-      "endAtEpoch": null
+      "startAtEpoch": 1740787200000,
+      "endAtEpoch": 1746230400000
     },
     {
       "id": "promo2",
@@ -17,8 +17,8 @@
       "percent": null,
       "buyX": 2,
       "payY": 1,
-      "startAtEpoch": null,
-      "endAtEpoch": null
+      "startAtEpoch": 1740787200000,
+      "endAtEpoch": 1746230400000
     },
     {
       "id": "promo3",
@@ -27,18 +27,18 @@
       "percent": 10,
       "buyX": null,
       "payY": null,
-      "startAtEpoch": null,
-      "endAtEpoch": null
+      "startAtEpoch": 1740787200000,
+      "endAtEpoch": 1746230400000
     },
     {
       "id": "promo4",
       "productId": "p5",
       "type": "BUY_X_PAY_Y",
-      "percent": null,
+      "percent": 1746230400000,
       "buyX": 3,
       "payY": 2,
-      "startAtEpoch": null,
-      "endAtEpoch": null
+      "startAtEpoch": 1740787200000,
+      "endAtEpoch": 1746230400000
     }
   ]
 }
