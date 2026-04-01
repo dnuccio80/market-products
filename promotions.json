@@ -2,7 +2,7 @@
   "promotions": [
     {
       "id": "promo1",
-      "productId": "p1",
+      "productsIds": "p1",
       "type": "PERCENT",
       "percent": 20,
       "buyX": null,
@@ -12,7 +12,7 @@
     },
     {
       "id": "promo2",
-      "productId": "p2",
+      "productsIds": "p2",
       "type": "BUY_X_PAY_Y",
       "percent": null,
       "buyX": 2,
@@ -22,7 +22,7 @@
     },
     {
       "id": "promo3",
-      "productId": "p3",
+      "productsIds": "p3",
       "type": "PERCENT",
       "percent": 10,
       "buyX": null,
@@ -32,7 +32,7 @@
     },
     {
       "id": "promo4",
-      "productId": "p5",
+      "productsIds": "p5",
       "type": "BUY_X_PAY_Y",
       "percent": 1746230400000,
       "buyX": 3,
