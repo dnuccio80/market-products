@@ -34,7 +34,7 @@
       "id": "promo4",
       "productsIds": "p5",
       "type": "BUY_X_PAY_Y",
-      "percent": 1746230400000,
+      "percent": 15,
       "buyX": 3,
       "payY": 2,
       "startAtEpoch": 1740787200000,
